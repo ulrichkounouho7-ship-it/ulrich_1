@@ -1,0 +1,29 @@
+body{
+    color:
+}
+.CV{
+    display:flex;
+}
+hr{
+    border:none;
+    border-top:4px solid red;
+}
+.section_droite{
+    margin-left:auto;
+}
+.header{
+    background-color:red;
+    color:black
+}
+.header h2{
+    margin-left:auto;
+    text-align:right;
+}
+.header span{
+    display:block;
+    margin-left:auto;
+    margin-right:20 px;
+    text-align:;
+    
+}
+
